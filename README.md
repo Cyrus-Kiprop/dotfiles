@@ -1,11 +1,51 @@
 # Dotfiles
 
-My optimized development environment.
+My optimized development environment, tailored for high-performance coding and a modern aesthetic.
 
-## Includes:
-- **Neovim**: Snappy config tailored for Ruby, JS, and DevOps.
-- **Tmux**: Modern top-bar with system monitoring.
-- **Kitty**: Industry-standard terminal setup with Tokyo Night Moon theme.
+## 🛠 Features
+- **Neovim**: Optimized for **Ruby/Rails**, **JavaScript/TypeScript**, and **DevOps**.
+- **Tmux**: Modern dashboard with system monitoring and Tokyo Night Moon theme.
+- **Kitty**: Industry-standard performance with JetBrainsMono Nerd Font.
 
-## Installation:
-Use symlinks to point these files to your `~/.config` directory.
+## 🚀 Quick Start (New Machine)
+
+### 1. Prerequisites
+Ensure you have the core tools installed (ideally via Homebrew):
+```bash
+brew install nvim tmux kitty ripgrep fd
+```
+
+### 2. Clone the Repository
+```bash
+git clone https://github.com/YOUR_USERNAME/dotfiles.git ~/dotfiles
+cd ~/dotfiles
+```
+
+### 3. Create Symlinks
+Link the config files to their expected locations:
+```bash
+# Neovim
+mkdir -p ~/.config
+ln -s ~/dotfiles/nvim ~/.config/nvim
+
+# Kitty
+ln -s ~/dotfiles/kitty ~/.config/kitty
+
+# Tmux
+ln -s ~/dotfiles/tmux/tmux.conf ~/.tmux.conf
+```
+
+### 4. Install Plugin Managers
+Install the managers that handle your extensions:
+
+**Tmux (TPM):**
+```bash
+git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
+```
+
+### 5. Finalize
+- **Tmux**: Open tmux and press `Prefix + I` to install plugins.
+- **Neovim**: Open nvim; `lazy.nvim` will automatically bootstrap and install all plugins.
+
+---
+*Created with care for a snappy development experience.*

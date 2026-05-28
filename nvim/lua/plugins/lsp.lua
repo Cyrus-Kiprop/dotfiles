@@ -13,6 +13,7 @@ return {
 
       lsp.defaults()
 
+      require("mason").setup()
       mason_lspconfig.setup()
 
       local servers = {

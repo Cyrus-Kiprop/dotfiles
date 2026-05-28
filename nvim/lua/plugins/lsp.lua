@@ -15,14 +15,19 @@ return {
 
       mason_lspconfig.setup()
 
-      mason_lspconfig.setup_handlers({
-        function(server_name)
-          lspconfig[server_name].setup(vim.tbl_deep_extend("force", {
-            capabilities = lsp.capabilities,
-            on_attach = lsp.on_attach,
-          }, lsp.servers[server_name] or {}))
-        end,
-      })
+      local servers = {
+        "lua_ls", "vtsls", "pyright", "rust_analyzer",
+        "html", "cssls", "jsonls", "bashls",
+        "dockerls", "docker_compose_language_service",
+        "yamlls", "ruby_lsp",
+      }
+
+      for _, server_name in ipairs(servers) do
+        lspconfig[server_name].setup(vim.tbl_deep_extend("force", {
+          capabilities = lsp.capabilities,
+          on_attach = lsp.on_attach,
+        }, lsp.servers[server_name] or {}))
+      end
     end,
   },
 }

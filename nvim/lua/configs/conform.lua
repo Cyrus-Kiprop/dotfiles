@@ -1,0 +1,26 @@
+return {
+  formatters_by_ft = {
+    lua             = { "stylua" },
+    ruby            = { "rubocop" },
+    javascript      = { "eslint_d" },
+    typescript      = { "eslint_d" },
+    javascriptreact = { "eslint_d" },
+    typescriptreact = { "eslint_d" },
+    html            = { "prettier" },
+    css             = { "prettier" },
+    scss            = { "prettier" },
+    json            = { "prettier" },
+    yaml            = { "prettier" },
+    markdown        = { "prettier" },
+    sh              = { "shfmt" },
+    bash            = { "shfmt" },
+    zsh             = { "shfmt" },
+    haml            = { "haml_lint" },
+    dockerfile      = {},
+    ["_"]           = { "trim_whitespace" },
+  },
+  format_on_save = {
+    timeout_ms = 3000,
+    lsp_fallback = true,
+  },
+}

@@ -43,14 +43,20 @@ Install the managers that handle your extensions:
 git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
 ```
 
-### 5. Per-project tools
+### 5. Install system dependencies
 
-**stylelint** (CSS / SCSS linter) is not managed by Mason — install it per project:
+Some tools are not available through Mason and must be installed globally.
 
+**shfmt** (shell script formatter):
+```bash
+curl -sS https://webi.sh/shfmt | sh; \
+source ~/.config/envman/PATH.env
+```
+
+**stylelint** (CSS / SCSS linter) — install per project, not globally:
 ```bash
 yarn add --dev stylelint
 ```
-
 It activates automatically when a stylelint config file (`.stylelintrc`, `stylelint.config.js`, etc.) exists in the project root.
 
 ### 6. Finalize

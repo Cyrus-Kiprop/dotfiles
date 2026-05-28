@@ -7,28 +7,25 @@ return {
       { "williamboman/mason-lspconfig.nvim", dependencies = { "williamboman/mason.nvim" } },
     },
     config = function()
-      local lspconfig = require("lspconfig")
-      local mason_lspconfig = require("mason-lspconfig")
       local lsp = require("configs.lspconfig")
 
       lsp.defaults()
 
       require("mason").setup()
-      mason_lspconfig.setup()
+      require("mason-lspconfig").setup()
 
-      local servers = {
+      -- Apply server-specific overrides
+      for server, config in pairs(lsp.servers) do
+        vim.lsp.config(server, config)
+      end
+
+      -- Enable servers (nvim-lspconfig provides their definitions)
+      vim.lsp.enable({
         "lua_ls", "vtsls", "pyright", "rust_analyzer",
         "html", "cssls", "jsonls", "bashls",
         "dockerls", "docker_compose_language_service",
         "yamlls", "ruby_lsp",
-      }
-
-      for _, server_name in ipairs(servers) do
-        lspconfig[server_name].setup(vim.tbl_deep_extend("force", {
-          capabilities = lsp.capabilities,
-          on_attach = lsp.on_attach,
-        }, lsp.servers[server_name] or {}))
-      end
+      })
     end,
   },
 }

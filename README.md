@@ -43,7 +43,17 @@ Install the managers that handle your extensions:
 git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
 ```
 
-### 5. Finalize
+### 5. Per-project tools
+
+**stylelint** (CSS / SCSS linter) is not managed by Mason — install it per project:
+
+```bash
+yarn add --dev stylelint
+```
+
+It activates automatically when a stylelint config file (`.stylelintrc`, `stylelint.config.js`, etc.) exists in the project root.
+
+### 6. Finalize
 - **Tmux**: Open tmux and press `Prefix + I` to install plugins.
 - **Neovim**: Open nvim; `lazy.nvim` will automatically bootstrap and install all plugins.
 

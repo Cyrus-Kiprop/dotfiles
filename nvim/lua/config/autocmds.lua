@@ -72,6 +72,15 @@ autocmd("FileType", {
   end,
 })
 
+-- Detect shell-like files with no extension
+autocmd({ "BufRead", "BufNewFile" }, {
+  group = augroup("shell_filetypes", { clear = true }),
+  pattern = { ".envrc", ".env.local", ".env.*", "*.env" },
+  callback = function()
+    vim.bo.filetype = "sh"
+  end,
+})
+
 -- Filetype detection
 vim.filetype.add({
   extension = {

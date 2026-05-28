@@ -19,6 +19,9 @@ return {
         vim.lsp.config(server, config)
       end
 
+      -- ts_ls conflicts with vtsls — disable it explicitly
+      vim.lsp.enable("ts_ls", false)
+
       -- Enable servers (nvim-lspconfig provides their definitions)
       vim.lsp.enable({
         "lua_ls", "vtsls", "pyright", "rust_analyzer",

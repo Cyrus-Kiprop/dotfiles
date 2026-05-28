@@ -1,11 +1,18 @@
+local eslint_configs = {
+  ".eslintrc", ".eslintrc.js", ".eslintrc.cjs",
+  ".eslintrc.json", ".eslintrc.yaml", ".eslintrc.yml",
+  "eslint.config.js", "eslint.config.mjs", "eslint.config.cjs",
+}
+
 return {
   formatters_by_ft = {
     lua             = { "stylua" },
     ruby            = { "rubocop" },
-    javascript      = { "eslint_d" },
-    typescript      = { "eslint_d" },
-    javascriptreact = { "eslint_d" },
-    typescriptreact = { "eslint_d" },
+    -- eslint_d when project has an eslint config, prettier otherwise
+    javascript      = { "eslint_d", "prettier", stop_after_first = true },
+    typescript      = { "eslint_d", "prettier", stop_after_first = true },
+    javascriptreact = { "eslint_d", "prettier", stop_after_first = true },
+    typescriptreact = { "eslint_d", "prettier", stop_after_first = true },
     html            = { "prettier" },
     css             = { "prettier" },
     scss            = { "prettier" },
@@ -18,6 +25,13 @@ return {
     haml            = { "haml_lint" },
     dockerfile      = {},
     ["_"]           = { "trim_whitespace" },
+  },
+  formatters = {
+    eslint_d = {
+      condition = function(_, ctx)
+        return vim.fs.find(eslint_configs, { path = ctx.filename, upward = true })[1] ~= nil
+      end,
+    },
   },
   format_on_save = {
     timeout_ms = 3000,

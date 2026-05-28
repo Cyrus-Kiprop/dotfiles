@@ -55,6 +55,11 @@ curl -sS https://webi.sh/shfmt | sh; \
 source ~/.config/envman/PATH.env
 ```
 
+**eslint** (JS / TS linter):
+```bash
+yarn global add eslint
+```
+
 **stylelint** (CSS / SCSS linter):
 ```bash
 yarn global add stylelint stylelint-config-standard

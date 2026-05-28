@@ -35,7 +35,7 @@ M.defaults = function()
 
       map("[d", vim.diagnostic.goto_prev, "Previous diagnostic")
       map("]d", vim.diagnostic.goto_next, "Next diagnostic")
-      map("<leader>e", vim.diagnostic.open_float, "Show diagnostic float")
+      map("<leader>de", vim.diagnostic.open_float, "Show diagnostic float")
       map("<leader>dl", vim.diagnostic.setloclist, "Diagnostic list")
 
       if vim.lsp.inlay_hint then

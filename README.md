@@ -24,8 +24,10 @@ cd ~/dotfiles
 ### 3. Create Symlinks
 Link the config files to their expected locations:
 ```bash
-# Neovim
 mkdir -p ~/.config
+
+# Neovim — remove existing directory first if present
+rm -rf ~/.config/nvim
 ln -s ~/dotfiles/nvim ~/.config/nvim
 
 # Kitty

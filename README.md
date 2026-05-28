@@ -55,11 +55,10 @@ curl -sS https://webi.sh/shfmt | sh; \
 source ~/.config/envman/PATH.env
 ```
 
-**stylelint** (CSS / SCSS linter) — install per project, not globally:
+**stylelint** (CSS / SCSS linter):
 ```bash
-yarn add --dev stylelint
+yarn global add stylelint stylelint-config-standard
 ```
-It activates automatically when a stylelint config file (`.stylelintrc`, `stylelint.config.js`, etc.) exists in the project root.
 
 ### 6. Finalize
 - **Tmux**: Open tmux and press `Prefix + I` to install plugins.

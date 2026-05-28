@@ -7,7 +7,7 @@ lint.linters_by_ft = {
   typescriptreact = { "eslint_d" },
   css             = { "stylelint" },
   scss            = { "stylelint" },
-  ruby            = { "rubocop" },
+  -- rubocop omitted: ruby_lsp spawns rubocop --lsp internally
   haml            = { "haml-lint" },
   sh              = { "shellcheck" },
   bash            = { "shellcheck" },

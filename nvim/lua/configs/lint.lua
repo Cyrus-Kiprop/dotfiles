@@ -8,7 +8,7 @@ lint.linters_by_ft = {
   css             = { "stylelint" },
   scss            = { "stylelint" },
   -- rubocop omitted: ruby_lsp spawns rubocop --lsp internally
-  haml            = { "haml-lint" },
+  haml            = { "haml_lint" },
   sh              = { "shellcheck" },
   bash            = { "shellcheck" },
   zsh             = { "shellcheck" },

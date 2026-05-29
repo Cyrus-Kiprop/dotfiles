@@ -65,6 +65,11 @@ yarn global add eslint
 yarn global add stylelint stylelint-config-standard
 ```
 
+**haml-lint** (Haml linter) — auto-installed by Mason, but requires Ruby on PATH:
+```bash
+gem install haml_lint
+```
+
 ### 6. Finalize
 - **Tmux**: Open tmux and press `Prefix + I` to install plugins.
 - **Neovim**: Open nvim; `lazy.nvim` will automatically bootstrap and install all plugins.

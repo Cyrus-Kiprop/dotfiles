@@ -12,6 +12,8 @@ return {
       null_ls.setup({
         sources = {
           require("none-ls.code_actions.eslint_d"),
+          -- haml_lint has no nvim-lint builtin; use none-ls diagnostics instead
+          null_ls.builtins.diagnostics.haml_lint,
         },
       })
     end,

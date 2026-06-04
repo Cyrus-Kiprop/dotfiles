@@ -32,11 +32,6 @@ return {
         return vim.fs.find(eslint_configs, { path = ctx.filename, upward = true })[1] ~= nil
       end,
     },
-    haml_lint = {
-      command = "haml-lint",
-      args = { "--auto-correct", "$FILENAME" },
-      stdin = false,
-    },
   },
   format_on_save = {
     timeout_ms = 3000,

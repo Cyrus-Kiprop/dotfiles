@@ -16,8 +16,10 @@ map("n", "<C-Left>", ":vertical resize -2<CR>", { silent = true, desc = "Resize 
 map("n", "<C-Right>", ":vertical resize +2<CR>", { silent = true, desc = "Resize window right" })
 
 -- Buffer navigation
-map("n", "<S-h>", ":bprevious<CR>", { silent = true, desc = "Previous buffer" })
-map("n", "<S-l>", ":bnext<CR>", { silent = true, desc = "Next buffer" })
+map("n", "<S-h>",   ":bprevious<CR>", { silent = true, desc = "Previous buffer" })
+map("n", "<S-l>",   ":bnext<CR>",     { silent = true, desc = "Next buffer" })
+map("n", "<Tab>",   ":bnext<CR>",     { silent = true, desc = "Next buffer" })
+map("n", "<S-Tab>", ":bprevious<CR>", { silent = true, desc = "Previous buffer" })
 map("n", "<leader>bd", ":bdelete<CR>", { silent = true, desc = "Delete buffer" })
 map("n", "<leader>bD", ":bdelete!<CR>", { silent = true, desc = "Force delete buffer" })
 

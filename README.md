@@ -12,7 +12,8 @@ My optimized development environment, tailored for high-performance coding and a
 ### 1. Prerequisites
 Ensure you have the core tools installed (ideally via Homebrew):
 ```bash
-brew install nvim tmux kitty ripgrep fd
+brew install nvim tmux kitty ripgrep fd yarn
+brew install --cask font-jetbrains-mono-nerd-font
 ```
 
 ### 2. Clone the Repository

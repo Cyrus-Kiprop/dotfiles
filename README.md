@@ -17,7 +17,7 @@ brew install nvim tmux kitty ripgrep fd
 
 ### 2. Clone the Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/dotfiles.git ~/dotfiles
+git clone https://github.com/Cyrus-Kiprop/dotfiles.git ~/dotfiles
 cd ~/dotfiles
 ```
 

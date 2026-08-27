@@ -14,7 +14,7 @@ return {
 
   -- Comments
   {
-    "numToStr/Comment.nvim",
+    "nvim-mini/mini.comment",
     event = { "BufReadPost", "BufNewFile" },
     opts = {},
   },
